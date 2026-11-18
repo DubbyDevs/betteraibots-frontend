@@ -107,9 +107,16 @@ function extractNewsArticlesFromSource() {
     const titleMatch = block.match(/title:\s*"((?:[^"\\]|\\.)*)"/);
     const excerptMatch = block.match(/excerpt:\s*"((?:[^"\\]|\\.)*)"/);
     const dateMatch = block.match(/date:\s*"([^"]+)"/);
+    const imageMatch = block.match(/image:\s*(?:require\([^)]+\)|"([^"]+)"|([A-Za-z0-9_]+))/);
     const articleContent = extractTemplateLiteralContent(block, 'content');
 
     if (!slugMatch || !titleMatch) continue;
+
+    let image = '';
+    if (imageMatch) {
+      if (imageMatch[1]) image = imageMatch[1];
+      else if (imageMatch[2] && imageMatch[2].startsWith('/')) image = imageMatch[2];
+    }
 
     articles.push({
       slug: slugMatch[1],
@@ -118,6 +125,7 @@ function extractNewsArticlesFromSource() {
         ? excerptMatch[1].replace(/\\"/g, '"').replace(/\\n/g, ' ').trim()
         : '',
       date: dateMatch ? dateMatch[1] : '',
+      image,
       content: articleContent
     });
   }

@@ -34,18 +34,22 @@ try {
       return;
     }
     const articleUrl = `https://betteraibots.com/news/${article.slug}`;
+    const contentImg = article.content.match(/src="(\/[^"]+\.(?:jpg|png|webp))"/i)?.[1];
+    const coverImg = article.image && String(article.image).startsWith('/')
+      ? article.image
+      : contentImg;
     const html = buildStaticPageHtml({
       title: article.title,
       description: article.excerpt || article.title,
       canonicalUrl: articleUrl,
-      ogImage: article.content.match(/src="(\/[^"]+\.(?:jpg|png|webp))"/i)?.[1]
-        ? `https://betteraibots.com${article.content.match(/src="(\/[^"]+\.(?:jpg|png|webp))"/i)[1]}`
+      ogImage: coverImg
+        ? `https://betteraibots.com${coverImg}`
         : 'https://betteraibots.com/og-image.png?v=3',
-      keywords: 'AI news, artificial intelligence, technology news, BetterAiBots',
+      keywords: 'AI news, artificial intelligence, technology news, BetterAiBots, AI tools, free AI trials',
       dateISO: parseNewsDate(article.date),
       bodyHtml: article.content,
-      ctaHref: null,
-      ctaLabel: null,
+      ctaHref: 'https://betteraibots.com/apps',
+      ctaLabel: 'Explore AI Apps',
       sectionLabel: 'AI News'
     });
     fs.writeFileSync(path.join(newsDir, `${article.slug}.html`), html);
