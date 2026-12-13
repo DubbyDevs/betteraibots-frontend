@@ -793,7 +793,8 @@ export default function ArticlePage() {
     "edesk": "https://www.edesk.com/?red=betterf2ec0b",
     "alttext": "https://alttext.ai/?red=betterf2ec0b",
     "involveme": "https://www.involve.me/?red=betterf2ec0b",
-    "gixo": "https://gixo.ai/?red=betterf2ec0b"
+    "gixo": "https://gixo.ai/?red=betterf2ec0b",
+    "soundplai": "https://SoundPlai.com"
   };
   
   const affiliateLink = affiliateLinks[article.id] || null;
@@ -1009,6 +1010,7 @@ export default function ArticlePage() {
     'alttext',
     'involveme',
     'gixo',
+    'soundplai',
     'seamless-ai-complete-guide',    'pinecone-vector-database'
   ];
   const usesNewsStyleLayout = articlesWithNewsStyleLayout.includes(article.id);
@@ -1302,6 +1304,7 @@ export default function ArticlePage() {
             "alttext": "https://betteraibots.com/alttext_ai_logo.jpg",
             "involveme": "https://betteraibots.com/involveme-logo.jpg",
             "gixo": "https://betteraibots.com/gixoai.png",
+            "soundplai": "https://betteraibots.com/soundplai.png",
             "seamless-ai-complete-guide": "https://betteraibots.com/assets/seemlessailogo.jpg"
           };
           return ogImageMap[article.id] || primaryImage || article.cover;
@@ -1413,7 +1416,8 @@ export default function ArticlePage() {
             "edesk": "https://betteraibots.com/edesklogo.jpg",
             "alttext": "https://betteraibots.com/alttext_ai_logo.jpg",
             "involveme": "https://betteraibots.com/involveme-logo.jpg",
-            "gixo": "https://betteraibots.com/gixoai.png"
+            "gixo": "https://betteraibots.com/gixoai.png",
+            "soundplai": "https://betteraibots.com/soundplai.png"
           };
           return ogImageMap[article.id] || primaryImage || article.cover;
         })()} />
@@ -1507,6 +1511,7 @@ export default function ArticlePage() {
             "alttext": "https://betteraibots.com/alttext_ai_logo.jpg",
             "involveme": "https://betteraibots.com/involveme-logo.jpg",
             "gixo": "https://betteraibots.com/gixoai.png",
+            "soundplai": "https://betteraibots.com/soundplai.png",
             "seamless-ai-complete-guide": "https://betteraibots.com/assets/seemlessailogo.jpg",
             "practice-ignition": "https://betteraibots.com/ignitionlogo.jpg",
             "omniseo": "https://betteraibots.com/omniseo.png",

@@ -92,6 +92,7 @@ const affiliateLinks = {  "runpod": "https://get.runpod.io/w3na2cm4xdjp",
   "alttext": "https://alttext.ai/?red=betterf2ec0b",
   "involveme": "https://www.involve.me/?red=betterf2ec0b",
   "gixo": "https://gixo.ai/?red=betterf2ec0b",
+  "soundplai": "https://SoundPlai.com",
   "gohighlevel": "https://www.gohighlevel.com/?fp_ref=baib",
   "weave": "https://partnerstack.getweave.com/BAIB"
 };
@@ -107,6 +108,7 @@ const ogImageMap = {
   "alttext": "https://betteraibots.com/alttext_ai_logo.jpg",
   "involveme": "https://betteraibots.com/involveme-logo.jpg",
   "gixo": "https://betteraibots.com/gixoai.png",
+  "soundplai": "https://betteraibots.com/soundplai.png",
   "databox": "https://betteraibots.com/assets/databoxai.jpg",  "invideo-ai": "https://betteraibots.com/assets/InVideoFreeTrial.png"
 };
 

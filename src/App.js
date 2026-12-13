@@ -507,6 +507,16 @@ function News({ searchValue }) {
 // Constant array for paid apps - defined outside component for stable reference
 const PAID_APPS = [
   {
+    name: "SoundPlai",
+    description: "Paid AI music studio and creative workspace combining an AI Beat Machine, Sound Maker, Rhythm Creator, Music Coach, and Music Listener so anyone can build beats, design sounds, learn music, and get feedback in one place",
+    category: "Music & Audio AI",
+    features: ["AI Beat Machine", "AI Sound Maker", "AI Rhythm Creator", "AI Music Coach", "AI Music Listener", "No recording studio required"],
+    price: "Paid plans",
+    link: "https://SoundPlai.com",
+    image: "/soundplai.png",
+    readMoreLink: "/learn/soundplai"
+  },
+  {
     name: "SEOSparkPlug",
     description: "AI-powered SEO platform that analyzes 50+ factors, writes code, optimizes social content, and tracks results in one workflow",
     category: "SEO & Digital Marketing",
@@ -786,6 +796,7 @@ const CATEGORY_GROUPS = {
     'Video Creation', 
     'Video Creation & Editing',
     'Voice & Audio AI',
+    'Music & Audio AI',
     'Video Editing'
   ],
   'Video & Audio': [
@@ -793,6 +804,7 @@ const CATEGORY_GROUPS = {
     'Video Creation', 
     'Video Creation & Editing',
     'Voice & Audio AI',
+    'Music & Audio AI',
     'Video Editing'
   ],
   'E-commerce': [
