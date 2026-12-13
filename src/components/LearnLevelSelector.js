@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import musebrand from '../assets/musebrand.jpg';
 
 // --- AI FOR DUMMIES GUIDE COMPONENT ---
 function AIForDummiesGuide({ onClose }) {
@@ -1211,7 +1210,7 @@ const LearnLevelSelector = () => {
                  boxSizing: "border-box",
                  alignItems: "stretch"
                }}>
-                               {/* MuseIt Card */}
+                               {/* ArtPlai Card */}
                 <div className="spotlight-card"
                 onMouseOver={e => { if (!isMobile) e.currentTarget.style.transform = "scale(1.02)"; }}
                 onMouseOut={e => { if (!isMobile) e.currentTarget.style.transform = "scale(1)"; }}
@@ -1228,8 +1227,8 @@ const LearnLevelSelector = () => {
                     boxSizing: "border-box"
                   }}>
                       <img
-                       src={musebrand}
-                       alt="MuseIt - AI Art Creation Platform"
+                       src="/musemushy.png"
+                       alt="ArtPlai - AI Art Creation Platform"
                        className="spotlight-card__img"
                        style={{
                          width: "200px",
@@ -1255,7 +1254,7 @@ const LearnLevelSelector = () => {
                          margin: "0 0 12px 0",
                          lineHeight: 1.3
                        }}>
-                         MuseIt
+                         ArtPlai
                        </h3>
                        <p style={{
                          color: "#9ca3af",
@@ -1299,7 +1298,7 @@ const LearnLevelSelector = () => {
                          rel="noopener noreferrer"
                          className="spotlight-card__btn-primary"
                        >
-                         Try MuseIt Free
+                         Try ArtPlai Free
                        </a>
                        <Link
                          to="/learn/museit-art-complete-guide"

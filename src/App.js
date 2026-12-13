@@ -23,8 +23,6 @@ import aitoolsdirectory from './assets/aitoolsdirectory.webp';
 import aitoolsdirectory2 from './assets/aitoolsdirectory2.webp';
 import aitoolsdirectory3 from './assets/aitoolsdirectory3.webp';
 import aitoolsdirectory4 from './assets/aitoolsdirectory4.webp';
-import baibshow2 from './assets/baibshow2.webp';
-import baibshow3 from './assets/baibshow3.webp';
 import anybiz from './assets/anybiz.webp';
 import castmagicai from './assets/castmagicai.webp';
 import runpod from './assets/runpod.webp';
@@ -38,7 +36,6 @@ import plesk1 from './assets/plesk1.jpg';
 import surecam1 from './assets/surecam1.jpg';
 import n8nicon from './assets/n8nicon.jpg';
 import mindstudioai from './assets/mindstudioai.jpeg';
-import seosparkplug1 from './assets/seosparkplug1.jpg';
 import ReCAPTCHA from "react-google-recaptcha";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
@@ -72,6 +69,7 @@ import Podcast from "./Podcast";
 import About from "./About";
 import VideoWatchPage from "./VideoWatchPage";
 import ThemeToggle from "./components/ThemeToggle";
+import AffiliateDisclosure from "./components/AffiliateDisclosure";
 import { ThemeProvider } from "./context/ThemeContext";
 
 
@@ -507,6 +505,16 @@ function News({ searchValue }) {
 // Constant array for paid apps - defined outside component for stable reference
 const PAID_APPS = [
   {
+    name: "TheUsTest",
+    description: "AI-powered human connection platform that helps couples, friends, families, and teams strengthen empathy, uncover perspective gaps, and spark meaningful conversations through guided exercises and an AI Test Studio",
+    category: "Relationships & Communication",
+    features: ["Interactive empathy experiences", "AI-powered Test Studio", "Specialized connection editions", "Personalized perspective insights", "Remote invitation links", "Guided meaningful conversations"],
+    price: "Paid plans",
+    link: "https://theustest.com",
+    image: "/theustestlogo.png",
+    readMoreLink: "/learn/the-us-test"
+  },
+  {
     name: "SoundPlai",
     description: "Paid AI music studio and creative workspace combining an AI Beat Machine, Sound Maker, Rhythm Creator, Music Coach, and Music Listener so anyone can build beats, design sounds, learn music, and get feedback in one place",
     category: "Music & Audio AI",
@@ -515,16 +523,6 @@ const PAID_APPS = [
     link: "https://SoundPlai.com",
     image: "/soundplai.png",
     readMoreLink: "/learn/soundplai"
-  },
-  {
-    name: "SEOSparkPlug",
-    description: "AI-powered SEO platform that analyzes 50+ factors, writes code, optimizes social content, and tracks results in one workflow",
-    category: "SEO & Digital Marketing",
-    features: ["50+ factor SEO analysis", "AI Optimization engine", "Live voice AI agent (SparkPlugger)", "Copy-ready code & schema fixes", "Social media optimization", "Competitive tracking & monitoring"],
-    price: "Free analysis / Paid plans",
-    link: "https://seosparkplug.com",
-    image: seosparkplug1,
-    readMoreLink: "/learn/seosparkplug"
   },
   {
     name: "MindStudio",
@@ -1454,6 +1452,7 @@ function Apps() {
         <p className="hero-subheadline custom-hero-desc">
           Discover the best AI applications: free tools, trial versions, and premium paid solutions, plus track all your AI apps and costs in one place.
         </p>
+        <AffiliateDisclosure />
       </div>
       
       <div style={{ 
@@ -2423,9 +2422,6 @@ const learnImages = [learnai, learnai2, learnai3, learnai4, learnai5, learnai6];
 // News images array - constant outside component
 const newsImages = [ainews, ainews2, ainews3, ainews4, ainews5];
 
-// Show images array - constant outside component (only first 2 images)
-const showImages = [baibshow2, baibshow3];
-
 // Apps images array - constant outside component
 const appsImages = [aitoolsdirectory, aitoolsdirectory2, aitoolsdirectory3, aitoolsdirectory4];
 
@@ -2463,10 +2459,6 @@ function Home({ botList, onOpenModal, searchValue, setSearchValue, showCategoryB
   const [newsIsTransitioning, setNewsIsTransitioning] = useState(true);
   
   // GPTs image slideshow state - removed (GPTs is now static)
-  
-  // Show image slideshow state - cross dissolve
-  const [showImageIndex, setShowImageIndex] = useState(0);
-  const [showPrevIndex, setShowPrevIndex] = useState(showImages.length - 1);
   
   // Apps image slideshow state - horizontal scroll left animation
   const [appsScrollPosition, setAppsScrollPosition] = useState(0);
@@ -2716,27 +2708,6 @@ function Home({ botList, onOpenModal, searchValue, setSearchValue, showCategoryB
       }
       
     }, 7000);
-    
-    return () => clearInterval(intervalId);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  // Show image slideshow effect - cross dissolve every 24 seconds (calm)
-  useEffect(() => {
-    // Preload show images
-    showImages.forEach((src) => {
-      const img = new Image();
-      img.src = src;
-    });
-
-    // Rotate between first two images every 24 seconds with cross-dissolve
-    const intervalId = setInterval(() => {
-      setShowImageIndex((prevIndex) => {
-        const nextIndex = (prevIndex + 1) % showImages.length;
-        setShowPrevIndex(prevIndex);
-        return nextIndex;
-      });
-    }, 24000); // 24 seconds - calm transition
     
     return () => clearInterval(intervalId);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -3058,95 +3029,6 @@ function Home({ botList, onOpenModal, searchValue, setSearchValue, showCategoryB
                   marginTop: '4px'
                 }}>
                   Latest AI updates & trends
-                </span>
-              </div>
-            </Link>
-          </div>
-          
-          {/* Bottom Row */}
-          <div style={{
-            display: 'flex',
-            justifyContent: 'center',
-            alignItems: 'center',
-            gap: isMobile ? '20px' : '35px',
-            width: '100%'
-          }}>
-            <Link 
-              to="/Podcast"
-              style={{ textDecoration: 'none' }}
-            >
-              <div style={{
-                display: 'flex',
-                flexDirection: 'column',
-                alignItems: 'center',
-                cursor: 'pointer',
-                transition: 'transform 0.2s',
-              }}
-              onMouseEnter={(e) => e.currentTarget.style.transform = 'scale(1.05)'}
-              onMouseLeave={(e) => e.currentTarget.style.transform = 'scale(1)'}
-              >
-                <div style={{
-                  width: isMobile ? '160px' : '240px',
-                  borderRadius: '8px',
-                  border: '2px solid var(--border-accent)',
-                  boxShadow: '0 4px 12px rgba(54, 255, 149, 0.3)',
-                  marginBottom: '10px',
-                  overflow: 'hidden',
-                  position: 'relative',
-                  height: isMobile ? '160px' : '240px'
-                }}>
-                  <img 
-                    src={showImages[showPrevIndex]} 
-                    alt="Show" 
-                    style={{ 
-                      width: '100%',
-                      height: '100%',
-                      objectFit: 'cover',
-                      display: 'block',
-                      opacity: showImageIndex === showPrevIndex ? 1 : 0,
-                      transition: 'opacity 1.5s ease-in-out',
-                      pointerEvents: 'none',
-                      position: 'absolute',
-                      top: 0,
-                      left: 0,
-                      zIndex: 1
-                    }} 
-                  />
-                  <img 
-                    src={showImages[showImageIndex]} 
-                    alt="Show" 
-                    style={{ 
-                      width: '100%',
-                      height: '100%',
-                      objectFit: 'cover',
-                      display: 'block',
-                      opacity: showImageIndex === showPrevIndex ? 0 : 1,
-                      transition: 'opacity 1.5s ease-in-out',
-                      pointerEvents: 'none',
-                      position: 'absolute',
-                      top: 0,
-                      left: 0,
-                      zIndex: 2
-                    }} 
-                  />
-                </div>
-                <span style={{
-                  color: 'var(--text-secondary)',
-                  fontSize: isMobile ? '0.9rem' : '1rem',
-                  fontWeight: 600,
-                  textAlign: 'center',
-                  marginTop: '8px'
-                }}>
-                  Show
-                </span>
-                <span style={{
-                  color: 'var(--text-muted)',
-                  fontSize: isMobile ? '0.7rem' : '0.75rem',
-                  textAlign: 'center',
-                  marginTop: '4px',
-                  opacity: 0.8
-                }}>
-                  Watch our podcast episodes
                 </span>
               </div>
             </Link>
@@ -4391,7 +4273,7 @@ function Legal() {
         BetterAiBots.com ("the Site") is a <b>free public directory</b> listing and linking to AI bots and OpenAI GPTs. The Site <b>does not own, operate, or control any listed bots, AI services, or third-party content</b>. Bots, content, and links are provided "as is" and solely for informational, entertainment, and educational purposes.
         <br /><br />
         <b>Affiliate Disclosure & Endorsement Policy:</b><br />
-        BetterAiBots.com may receive compensation for some links and recommendations through affiliate partnerships. While we are not affiliated with OpenAI directly, we do have affiliate relationships with certain AI tool providers and services. However, listing any bot or service does not constitute a blanket endorsement, and we do not guarantee the quality, safety, or suitability of any listed tools. Users should always conduct their own research and due diligence before using any AI service.
+        BetterAiBots.com participates in affiliate and partner programs throughout the website. If you sign up or make a purchase through our links, we may earn a commission or referral percentage at no additional cost to you. You are never charged more for using links on BetterAiBots.com. While we are not affiliated with OpenAI directly, we maintain partner relationships with certain AI tool providers and services. Listing any tool or service does not constitute a blanket endorsement, and we do not guarantee the quality, safety, or suitability of any listed tools. Users should always conduct their own research and due diligence before using any AI service.
         <br /><br />
         <b>No Vetting, Verification, or Guarantee:</b><br />
         <b>Bots and links on this site are user-submitted or publicly available, and have <u>not been vetted, checked, reviewed, or verified for safety, accuracy, reliability, lawfulness, or suitability</u> by BetterAiBots.com.</b> We do not guarantee the quality, legality, completeness, or accuracy of any information, service, or software.
@@ -5373,6 +5255,9 @@ function FooterWithWallets({ showPWAInstallButton = false, onPWAInstallClick }) 
         </div>
       </div>
 
+      {/* Site-wide Minimal Affiliate Disclosure */}
+      <AffiliateDisclosure variant="footer" />
+
       {/* Bottom Bar: Copyright and Legal */}
       <div className="site-footer__bar">
         <span className="site-footer__copyright">
@@ -6164,6 +6049,7 @@ function NewsArticle() {
             return content;
           })()
         }} />
+        <AffiliateDisclosure />
         
         <div className="article-footer">
           <div className="share-buttons">

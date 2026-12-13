@@ -93,11 +93,13 @@ const affiliateLinks = {  "runpod": "https://get.runpod.io/w3na2cm4xdjp",
   "involveme": "https://www.involve.me/?red=betterf2ec0b",
   "gixo": "https://gixo.ai/?red=betterf2ec0b",
   "soundplai": "https://SoundPlai.com",
+  "the-us-test": "https://theustest.com",
   "gohighlevel": "https://www.gohighlevel.com/?fp_ref=baib",
   "weave": "https://partnerstack.getweave.com/BAIB"
 };
 
 const ogImageMap = {
+  "museit-art-complete-guide": "https://betteraibots.com/museit-atelier.png",
   "pinecone-vector-database": "https://betteraibots.com/pineconeai.jpg",
   "practice-ignition": "https://betteraibots.com/ignitionlogo.jpg",
   "apollo-io": "https://betteraibots.com/apollo.png",
@@ -109,6 +111,7 @@ const ogImageMap = {
   "involveme": "https://betteraibots.com/involveme-logo.jpg",
   "gixo": "https://betteraibots.com/gixoai.png",
   "soundplai": "https://betteraibots.com/soundplai.png",
+  "the-us-test": "https://betteraibots.com/theustestshareimage.png",
   "databox": "https://betteraibots.com/assets/databoxai.jpg",  "invideo-ai": "https://betteraibots.com/assets/InVideoFreeTrial.png"
 };
 

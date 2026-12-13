@@ -7,7 +7,6 @@ import claudeailogo from '../assets/claudeailogo.jpg';
 import geminiai from '../assets/geminiai.jpg';
 import consensus1 from '../assets/consensus1.jpg';
 import browseai1 from '../assets/browseai1.jpg';
-import musebrand from '../assets/musebrand.jpg';
 import landingi1 from '../assets/landingi1.jpg';
 import vistasocial from '../assets/vistasocial.jpg';
 import datahawkai from '../assets/datahawkai.jpg';
@@ -61,13 +60,23 @@ export const freeAppsData = [
 
 export const trialAppsData = [
   {
-    name: "MuseIt",
+    name: "SEOSparkPlug",
+    description: "AI-powered SEO platform that analyzes 50+ factors, writes code, optimizes social content, and tracks results in one workflow",
+    category: "SEO & Digital Marketing",
+    features: ["50+ factor SEO analysis", "AI Optimization engine", "Live voice AI agent (SparkPlugger)", "Copy-ready code & schema fixes", "Social media optimization", "Competitive tracking & monitoring"],
+    link: "https://seosparkplug.com",
+    trialInfo: "Free SEO analysis",
+    image: "/freeseoscore.jpg",
+    readMoreLink: "/learn/seosparkplug"
+  },
+  {
+    name: "ArtPlai",
     description: "AI-powered art creation platform that turns your imagination into beautiful artwork. Turn the noise into art with guided creativity and mindfulness-focused design",
     category: "Creative & Design",
     features: ["AI art generation", "Gallery ready quality", "No technical skills", "Creative assistant", "Mindfulness focused design"],
     link: "https://museit.art/?ref=BAIB",
     trialInfo: "Free Trial Available",
-    image: musebrand,
+    image: "/musemushy.png",
     readMoreLink: "/learn/museit-art-complete-guide"
   },
   {

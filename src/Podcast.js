@@ -51,7 +51,7 @@ function Podcast() {
     { name: 'ThorData', url: 'https://www.thordata.com/' }
   ];
   const museitLinks = [
-    { name: 'MuseIt', url: 'https://museit.art' }
+    { name: 'ArtPlai', url: 'https://museit.art' }
   ];
   const pomelliLinks = [
     { name: 'GoHighLevel', url: 'https://www.gohighlevel.com/?fp_ref=baib' },
@@ -155,8 +155,8 @@ function Podcast() {
     },
     {
       id: 'hGeW2slgRcY',
-      title: 'MuseIt - AI Art for Beginners',
-      description: 'A beginner-friendly walkthrough on turning prompts into polished AI artwork with MuseIt.',
+      title: 'ArtPlai - AI Art for Beginners',
+      description: 'A beginner-friendly walkthrough on turning prompts into polished AI artwork with ArtPlai (Museit.art).',
       thumbnail: 'https://img.youtube.com/vi/hGeW2slgRcY/maxresdefault.jpg'
     },
     {

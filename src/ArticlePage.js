@@ -5,6 +5,10 @@ import { articles } from "./Articles";
 import { freeAppsData, trialAppsData } from "./data/appsData";
 import { getArticleKeywords, getArticleSeoDescription } from "./data/articleSeo";
 import { buildReadMoreEnhancement, buildReadMoreFaqSchema } from "./data/readMoreEnhancements";
+import { MODERN_LEARN_GUIDES } from "./data/modernLearnGuides";
+import { getPaidAppModernGuide, getTrialAppModernGuide } from "./data/paidAppGuideMeta";
+import ModernLearnGuide from "./components/ModernLearnGuide";
+import AffiliateDisclosure from "./components/AffiliateDisclosure";
 import articleIndexingRules from "./data/articleIndexingRules.json";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -794,7 +798,8 @@ export default function ArticlePage() {
     "alttext": "https://alttext.ai/?red=betterf2ec0b",
     "involveme": "https://www.involve.me/?red=betterf2ec0b",
     "gixo": "https://gixo.ai/?red=betterf2ec0b",
-    "soundplai": "https://SoundPlai.com"
+    "soundplai": "https://SoundPlai.com",
+    "the-us-test": "https://theustest.com"
   };
   
   const affiliateLink = affiliateLinks[article.id] || null;
@@ -1011,6 +1016,7 @@ export default function ArticlePage() {
     'involveme',
     'gixo',
     'soundplai',
+    'the-us-test',
     'seamless-ai-complete-guide',    'pinecone-vector-database'
   ];
   const usesNewsStyleLayout = articlesWithNewsStyleLayout.includes(article.id);
@@ -1250,7 +1256,7 @@ export default function ArticlePage() {
             "spiky-ai": "https://betteraibots.com/spikyai.png",
             "emergent": "https://betteraibots.com/emergentai.png",
             "sleekflow": "https://betteraibots.com/sleekflowai.jpg",            "tidio-ai": "https://betteraibots.com/tidio2.jpg?v=2",
-            "museit-art-complete-guide": "https://betteraibots.com/assets/musebrand.jpg",            "netlify-complete-guide": "https://betteraibots.com/netlify-ai.jpeg",
+            "museit-art-complete-guide": "https://betteraibots.com/museit-atelier.png",            "netlify-complete-guide": "https://betteraibots.com/netlify-ai.jpeg",
             "pinecone-vector-database": "https://betteraibots.com/pineconeai.jpg",
             "prezi-complete-guide": "https://betteraibots.com/assets/preziai.png",
             "printify-complete-guide": "https://betteraibots.com/printifylogo.png",
@@ -1305,6 +1311,7 @@ export default function ArticlePage() {
             "involveme": "https://betteraibots.com/involveme-logo.jpg",
             "gixo": "https://betteraibots.com/gixoai.png",
             "soundplai": "https://betteraibots.com/soundplai.png",
+            "the-us-test": "https://betteraibots.com/theustestshareimage.png",
             "seamless-ai-complete-guide": "https://betteraibots.com/assets/seemlessailogo.jpg"
           };
           return ogImageMap[article.id] || primaryImage || article.cover;
@@ -1369,7 +1376,7 @@ export default function ArticlePage() {
             "spiky-ai": "https://betteraibots.com/spikyai.png",
             "emergent": "https://betteraibots.com/emergentai.png",
             "sleekflow": "https://betteraibots.com/sleekflowai.jpg",            "tidio-ai": "https://betteraibots.com/tidio2.jpg?v=2",
-            "museit-art-complete-guide": "https://betteraibots.com/assets/musebrand.jpg",            "netlify-complete-guide": "https://betteraibots.com/netlify-ai.jpeg",
+            "museit-art-complete-guide": "https://betteraibots.com/museit-atelier.png",            "netlify-complete-guide": "https://betteraibots.com/netlify-ai.jpeg",
             "pinecone-vector-database": "https://betteraibots.com/pineconeai.jpg",
             "prezi-complete-guide": "https://betteraibots.com/assets/preziai.png",
             "printify-complete-guide": "https://betteraibots.com/printifylogo.png",
@@ -1417,7 +1424,8 @@ export default function ArticlePage() {
             "alttext": "https://betteraibots.com/alttext_ai_logo.jpg",
             "involveme": "https://betteraibots.com/involveme-logo.jpg",
             "gixo": "https://betteraibots.com/gixoai.png",
-            "soundplai": "https://betteraibots.com/soundplai.png"
+            "soundplai": "https://betteraibots.com/soundplai.png",
+            "the-us-test": "https://betteraibots.com/theustestshareimage.png"
           };
           return ogImageMap[article.id] || primaryImage || article.cover;
         })()} />
@@ -1460,7 +1468,7 @@ export default function ArticlePage() {
                 "adwisely": "https://betteraibots.com/adwisely.png",                "airia": "https://betteraibots.com/airiaaidemo.jpg?v=2",
                 "runpod": "https://betteraibots.com/runpod.jpg?v=2",                "castmagic": "https://betteraibots.com/castmagicai.jpg?v=2",
                 "anybiz": "https://betteraibots.com/anybizio.jpg?v=2",
-                "megahr": "https://betteraibots.com/megahr.jpg?v=2",                "museit-art-complete-guide": "https://betteraibots.com/assets/musebrand.jpg",            "netlify-complete-guide": "https://betteraibots.com/netlify-ai.jpeg",
+                "megahr": "https://betteraibots.com/megahr.jpg?v=2",                "museit-art-complete-guide": "https://betteraibots.com/museit-atelier.png",            "netlify-complete-guide": "https://betteraibots.com/netlify-ai.jpeg",
             "pinecone-vector-database": "https://betteraibots.com/pineconeai.jpg",
             "prezi-complete-guide": "https://betteraibots.com/assets/preziai.png",
             "printify-complete-guide": "https://betteraibots.com/printifylogo.png",
@@ -1512,6 +1520,7 @@ export default function ArticlePage() {
             "involveme": "https://betteraibots.com/involveme-logo.jpg",
             "gixo": "https://betteraibots.com/gixoai.png",
             "soundplai": "https://betteraibots.com/soundplai.png",
+            "the-us-test": "https://betteraibots.com/theustestshareimage.png",
             "seamless-ai-complete-guide": "https://betteraibots.com/assets/seemlessailogo.jpg",
             "practice-ignition": "https://betteraibots.com/ignitionlogo.jpg",
             "omniseo": "https://betteraibots.com/omniseo.png",
@@ -1579,6 +1588,19 @@ export default function ArticlePage() {
         )}
       </Helmet>
       
+      {(() => {
+        const modernGuide =
+          MODERN_LEARN_GUIDES[article.id] ||
+          getPaidAppModernGuide(article, { bitdefenderUserGuideVideo }) ||
+          getTrialAppModernGuide(article);
+        return modernGuide ? (
+          <ModernLearnGuide
+            guide={modernGuide}
+            shareSection={renderShareButtons()}
+            relatedArticles={findRelatedArticles(article, articles, 2)}
+            fromPage={fromPage}
+          />
+        ) : (
       <div className="article-container">
       {topShareSection}
       <div className="article-content">
@@ -3657,6 +3679,7 @@ export default function ArticlePage() {
         );
       })()}
       </div>
+      <AffiliateDisclosure />
       {/* Bottom-centered share buttons */}
       {usesNewsStyleLayout ? (
         <div className="article-footer">
@@ -3762,6 +3785,8 @@ export default function ArticlePage() {
         </div>
       </nav>
       </div>
+        );
+      })()}
     </>
   );
 }
