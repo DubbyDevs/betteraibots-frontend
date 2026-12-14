@@ -378,6 +378,8 @@ export const MODERN_LEARN_GUIDES = {
     steps: {
       eyebrow: 'Step-by-Step Workflow',
       title: 'Getting Started with SoundPlai',
+      image: '/soundplaywide.webp',
+      imageAlt: 'SoundPlai wide studio overview',
       items: [
         {
           title: 'Sign up on SoundPlai.com',
