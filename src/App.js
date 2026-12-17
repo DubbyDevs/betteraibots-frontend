@@ -877,6 +877,14 @@ const CATEGORY_GROUPS = {
 
 // --- APPS PAGE ---
 function Apps() {  
+  const [shuffledTrialApps] = useState(() => {
+    const apps = [...trialAppsData];
+    for (let i = apps.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [apps[i], apps[j]] = [apps[j], apps[i]];
+    }
+    return apps;
+  });
   const [activeSection, setActiveSection] = useState('trial');
   const [isMobile, setIsMobile] = useState(window.innerWidth <= 768);
   const { section: sectionFromUrl } = useParams();
@@ -975,11 +983,11 @@ function Apps() {
 
   const trialApps = useMemo(() => {
     let apps = progressMode 
-      ? trialAppsData.filter(app => {
+      ? shuffledTrialApps.filter(app => {
           const progress = userProgress[app.name] || {};
           return !['started', 'completed', 'no_longer_want'].includes(progress.status);
         })
-      : trialAppsData;
+      : shuffledTrialApps;
     
     // Apply category filter
     if (selectedCategory !== 'all') {
@@ -987,7 +995,7 @@ function Apps() {
     }
     
     return apps;
-  }, [progressMode, userProgress, selectedCategory, matchesCategory]);
+  }, [progressMode, userProgress, selectedCategory, matchesCategory, shuffledTrialApps]);
 
   const freeApps = useMemo(() => {
     let apps = progressMode 
