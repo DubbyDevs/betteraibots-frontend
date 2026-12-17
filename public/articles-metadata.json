@@ -210,10 +210,45 @@
     "cover": null
   },
   {
+    "id": "seospace",
+    "title": "SEOSpace Guide: Squarespace SEO Audits, Page Improvements and Practical Tips",
+    "date": "December 17, 2026",
+    "preview": "Use SEOSpace to organize Squarespace SEO work: prioritize audit findings, improve important pages, review AI suggestions, and measure relevant search traffic.",
+    "cover": null
+  },
+  {
+    "id": "audiorista",
+    "title": "Audiorista Guide: Branded Content Apps, Subscriptions and Launch Tips",
+    "date": "December 17, 2026",
+    "preview": "Audiorista: Branded content app platform for publishing audio, video, and reading material with membership and subscription workflows",
+    "cover": null
+  },
+  {
+    "id": "grape-leads",
+    "title": "Grape Leads Guide: Find Local Business Prospects, Review Leads and Plan Outreach",
+    "date": "December 17, 2026",
+    "preview": "Grape Leads: Local business prospect research for agencies seeking potential web design and digital service clients",
+    "cover": null
+  },
+  {
+    "id": "clonable",
+    "title": "Clonable Guide: Website Translation, Localization, International SEO and Setup Tips",
+    "date": "December 17, 2026",
+    "preview": "Clonable: Website translation and localization platform for managing language versions from an existing source website",
+    "cover": null
+  },
+  {
+    "id": "firstquote-ai",
+    "title": "FirstQuote.ai Guide: Lead Replies, Setup, Qualification and Practical Tips",
+    "date": "December 17, 2026",
+    "preview": "FirstQuote.ai: AI lead response assistant for local service businesses, with enquiry qualification, follow ups, and human handoffs",
+    "cover": null
+  },
+  {
     "id": "oneflow",
     "title": "Oneflow Guide: Contract Templates, Approvals, E-Signatures and Workflow Tips",
     "date": "December 17, 2026",
-    "preview": "Learn how to evaluate Oneflow, prepare reusable contract templates, organize approvals, test signing, and keep track of agreements after signature.",
+    "preview": "Oneflow: Contract workspace for preparing agreements, collaborating on changes, collecting electronic signatures, and managing signed contracts",
     "cover": null
   },
   {

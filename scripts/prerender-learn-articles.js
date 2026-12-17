@@ -88,6 +88,11 @@ const affiliateLinks = {  "babylovegrowth": "https://www.babylovegrowth.ai/?red=
   "mera-work": "https://mera.work/?red=betterf2ec0b",
   "parallel": "https://parallellabs.app/?red=betterf2ec0b",
   "buzz": "https://buzz.ai/?red=betterf2ec0b",
+  "seospace": "https://www.seospace.co/?red=betterf2ec0b",
+  "audiorista": "https://www.audiorista.com/?red=betterf2ec0b",
+  "grape-leads": "https://grapeleads.com/?gr_pk=YD38",
+  "clonable": "https://clonable.net/?red=betterf2ec0b",
+  "firstquote-ai": "https://firstquote.ai/?red=betterf2ec0b",
   "oneflow": "https://oneflow.com/product-tour/?red=betterf2ec0b&utm_source=betterf2ec0b&utm_medium=revshare&utm_affiliate_network=reditus",
   "salestarget-ai": "https://salestarget.ai/?red=betterf2ec0b",
   "algomo": "https://algomo.com/?red=betterf2ec0b",
@@ -102,6 +107,11 @@ const affiliateLinks = {  "babylovegrowth": "https://www.babylovegrowth.ai/?red=
 };
 
 const ogImageMap = {
+  "seospace": "https://betteraibots.com/seospaceai.webp",
+  "audiorista": "https://betteraibots.com/audioristaimage2.webp",
+  "grape-leads": "https://betteraibots.com/grapeleadsimage.webp",
+  "clonable": "https://betteraibots.com/clonableimage.webp",
+  "firstquote-ai": "https://betteraibots.com/firstquoteimage.webp",
   "oneflow": "https://betteraibots.com/oneflowimage.webp",
   "salestarget-ai": "https://betteraibots.com/salestargetimage.webp",
   "babylovegrowth": "https://betteraibots.com/babylovegrowthimage.webp",

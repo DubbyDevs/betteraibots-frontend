@@ -60,6 +60,56 @@ export const freeAppsData = [
 
 export const trialAppsData = [
   {
+    name: "SEOSpace",
+    description: "Squarespace-focused SEO audits, on-page guidance, keyword research, and search visibility workflows",
+    category: "SEO & Digital Marketing",
+    features: ["Squarespace SEO audits", "On-page guidance", "Keyword research", "Search reporting", "Plan-dependent AI assistance"],
+    link: "https://www.seospace.co/?red=betterf2ec0b",
+    trialInfo: "Check current trial and per-site plan terms",
+    image: "/seospaceai.webp",
+    readMoreLink: "/learn/seospace"
+  },
+  {
+    name: "Audiorista",
+    description: "Branded content app platform for publishing audio, video, and reading material with membership and subscription workflows",
+    category: "Content Creation & Media",
+    features: ["Branded apps", "Content library", "Audio and video publishing", "Subscriptions", "Audience analytics"],
+    link: "https://www.audiorista.com/?red=betterf2ec0b",
+    trialInfo: "Check plan-specific demo and trial terms",
+    image: "/audiorista_logo.jpg",
+    readMoreLink: "/learn/audiorista"
+  },
+  {
+    name: "Grape Leads",
+    description: "Local business prospect research for agencies seeking potential web design and digital-service clients",
+    category: "Sales & CRM",
+    features: ["Geographic searches", "Business-type filters", "Website-presence screening", "Lead research", "Export workflows"],
+    link: "https://grapeleads.com/?gr_pk=YD38",
+    trialInfo: "Check current access and credit options",
+    image: "/grapeleadsai.png",
+    readMoreLink: "/learn/grape-leads"
+  },
+  {
+    name: "Clonable",
+    description: "Website translation and localization platform for managing language versions from an existing source website",
+    category: "Web Design & Development",
+    features: ["Website translation", "Localized content", "Source-site synchronization", "Glossary controls", "International SEO support"],
+    link: "https://clonable.net/?red=betterf2ec0b",
+    trialInfo: "Explore the demo and current plans",
+    image: "/clonable-logo.jpg",
+    readMoreLink: "/learn/clonable"
+  },
+  {
+    name: "FirstQuote.ai",
+    description: "AI lead response assistant for local service businesses, with enquiry qualification, follow-ups, and human handoffs",
+    category: "Sales & CRM",
+    features: ["Incoming lead replies", "Qualification", "Business-specific instructions", "Follow-ups", "Human handoffs", "Conversation inbox"],
+    link: "https://firstquote.ai/?red=betterf2ec0b",
+    trialInfo: "See current qualified-lead trial and billing terms",
+    image: "/firstquote-ai-brand.png",
+    readMoreLink: "/learn/firstquote-ai"
+  },
+  {
     name: "Oneflow",
     description: "Contract workspace for preparing agreements, collaborating on changes, collecting electronic signatures, and managing signed contracts",
     category: "Business Management",
