@@ -11,7 +11,8 @@ const {
 } = require('./read-more-enhancements');
 const articleIndexingRules = require('../src/data/articleIndexingRules.json');
 
-const affiliateLinks = {  "runpod": "https://get.runpod.io/w3na2cm4xdjp",
+const affiliateLinks = {  "babylovegrowth": "https://www.babylovegrowth.ai/?red=betterf2ec0b",
+  "runpod": "https://get.runpod.io/w3na2cm4xdjp",
   "netlify-complete-guide": "https://join.netlify.com/BAIB2",
   "seosparkplug": "https://seosparkplug.com",
   "brevo-complete-guide": "https://get.brevo.com/um9xszmf3nfd",
@@ -87,6 +88,8 @@ const affiliateLinks = {  "runpod": "https://get.runpod.io/w3na2cm4xdjp",
   "mera-work": "https://mera.work/?red=betterf2ec0b",
   "parallel": "https://parallellabs.app/?red=betterf2ec0b",
   "buzz": "https://buzz.ai/?red=betterf2ec0b",
+  "oneflow": "https://oneflow.com/product-tour/?red=betterf2ec0b&utm_source=betterf2ec0b&utm_medium=revshare&utm_affiliate_network=reditus",
+  "salestarget-ai": "https://salestarget.ai/?red=betterf2ec0b",
   "algomo": "https://algomo.com/?red=betterf2ec0b",
   "edesk": "https://www.edesk.com/?red=betterf2ec0b",
   "alttext": "https://alttext.ai/?red=betterf2ec0b",
@@ -99,6 +102,9 @@ const affiliateLinks = {  "runpod": "https://get.runpod.io/w3na2cm4xdjp",
 };
 
 const ogImageMap = {
+  "oneflow": "https://betteraibots.com/oneflowimage.webp",
+  "salestarget-ai": "https://betteraibots.com/salestargetimage.webp",
+  "babylovegrowth": "https://betteraibots.com/babylovegrowthimage.webp",
   "museit-art-complete-guide": "https://betteraibots.com/museit-atelier.png",
   "pinecone-vector-database": "https://betteraibots.com/pineconeai.jpg",
   "practice-ignition": "https://betteraibots.com/ignitionlogo.jpg",

@@ -1,5 +1,5 @@
 import { CATEGORY_SLUGS } from './constants';
-import React, { useState, useEffect, useMemo, useRef, useCallback } from "react";
+import React, { useState, useEffect, useMemo, useCallback } from "react";
 import placeholderImg from './assets/bot-placeholder.webp';
 import betteraibotslive from './assets/betteraibotslive.webp';
 import betteraibotslive2 from './assets/betteraibotslive2.webp';
@@ -39,7 +39,7 @@ import mindstudioai from './assets/mindstudioai.jpeg';
 import ReCAPTCHA from "react-google-recaptcha";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
-import { Modal, Button, Form } from "react-bootstrap";
+import { Modal, Button, Form, OverlayTrigger, Tooltip } from "react-bootstrap";
 import {
   BrowserRouter as Router,
   Navigate,
@@ -925,14 +925,6 @@ function Apps() {
     localStorage.setItem('baib_progress_mode', progressMode);
   }, [progressMode]);
 
-  // Cleanup hover timeout on unmount
-  useEffect(() => {
-    return () => {
-      if (hoverTimeoutRef.current) {
-        clearTimeout(hoverTimeoutRef.current);
-      }
-    };
-  }, []);
 
   // Get all unique categories from all app sources and map them to groups
   const allCategories = useMemo(() => {
@@ -1129,7 +1121,6 @@ function Apps() {
       answer: "Save them with Progress Mode, open the matching Learn guides, test one real workflow, then organize keepers in My AI. From there, check News for major product updates and our channel/podcast for demos so your stack stays current as your projects change."
     }
   ];
-  const hoverTimeoutRef = useRef(null);
   
   // Toggle feature expansion on mobile
   const toggleFeature = (cardId, featureIndex) => {
@@ -1589,11 +1580,18 @@ function Apps() {
           }}>
             {progressMode ? '🚀 Progress Mode ON' : '📊 Enable Progress Mode'}
           </span>
-          <div 
-            onClick={() => setProgressMode(!progressMode)}
+          <button
+            type="button"
+            role="switch"
+            aria-checked={progressMode}
+            aria-label="Progress Mode"
+            onClick={() => setProgressMode(current => !current)}
             style={{
               width: '50px',
               height: '26px',
+              flexShrink: 0,
+              border: 0,
+              padding: 0,
               background: progressMode ? '#36ff95' : 'rgba(255, 255, 255, 0.1)',
               borderRadius: '13px',
               position: 'relative',
@@ -1601,7 +1599,7 @@ function Apps() {
               transition: 'all 0.3s ease'
             }}
           >
-            <div style={{
+            <span aria-hidden="true" style={{
               width: '20px',
               height: '20px',
               background: '#fff',
@@ -1612,7 +1610,7 @@ function Apps() {
               transition: 'all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55)',
               boxShadow: '0 2px 4px rgba(0,0,0,0.2)'
             }} />
-          </div>
+          </button>
           <Link 
             to="/my-ai" 
             style={{ 
@@ -1629,20 +1627,17 @@ function Apps() {
           >
             Go to My AI Dashboard
           </Link>
+          <OverlayTrigger
+            placement="top"
+            trigger={['hover', 'focus']}
+            overlay={<Tooltip id="progress-mode-help-tooltip">About Progress Mode</Tooltip>}
+          >
           <button
+            type="button"
+            aria-label="About Progress Mode"
+            aria-haspopup="dialog"
+            aria-expanded={showProgressHelp}
             onClick={() => setShowProgressHelp(true)}
-            onMouseEnter={() => {
-              if (!isMobile) {
-                hoverTimeoutRef.current = setTimeout(() => {
-                  setShowProgressHelp(true);
-                }, 800); // 800ms delay on hover
-              }
-            }}
-            onMouseLeave={() => {
-              if (hoverTimeoutRef.current) {
-                clearTimeout(hoverTimeoutRef.current);
-              }
-            }}
             style={{
               marginLeft: '8px',
               width: '24px',
@@ -1670,10 +1665,10 @@ function Apps() {
               e.target.style.transform = 'scale(1)';
               e.target.style.boxShadow = 'none';
             }}
-            title="Hover or click to learn about Progress Mode"
           >
             ?
           </button>
+          </OverlayTrigger>
         </div>
 
         {/* Progress Help Modal */}

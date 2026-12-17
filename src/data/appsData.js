@@ -60,6 +60,36 @@ export const freeAppsData = [
 
 export const trialAppsData = [
   {
+    name: "Oneflow",
+    description: "Contract workspace for preparing agreements, collaborating on changes, collecting electronic signatures, and managing signed contracts",
+    category: "Business Management",
+    features: ["Contract templates", "Digital contracts", "Electronic signatures", "Approval workflows", "Contract management"],
+    link: "https://oneflow.com/product-tour/?red=betterf2ec0b&utm_source=betterf2ec0b&utm_medium=revshare&utm_affiliate_network=reditus",
+    trialInfo: "Explore the product tour and current plans",
+    image: "/oneflow-brand.jpg",
+    readMoreLink: "/learn/oneflow"
+  },
+  {
+    name: "SalesTarget.ai",
+    description: "B2B prospecting and sales outreach platform combining lead discovery, enrichment, email and LinkedIn workflows, CRM, and AI writing assistance",
+    category: "Sales & CRM",
+    features: ["Lead discovery", "Contact enrichment", "Email outreach", "LinkedIn workflows", "CRM pipeline", "AI Copilot"],
+    link: "https://salestarget.ai/?red=betterf2ec0b",
+    trialInfo: "See current plans and access options",
+    image: "/salestargetai.webp",
+    readMoreLink: "/learn/salestarget-ai"
+  },
+  {
+    name: "BabyLoveGrowth",
+    description: "SEO content planning, article publishing, site health checks, and AI search visibility tracking for businesses building organic traffic",
+    category: "SEO & Digital Marketing",
+    features: ["Content planning", "AI article creation", "Publishing workflows", "Site health checks", "AI visibility tracking", "Backlink exchange"],
+    link: "https://www.babylovegrowth.ai/?red=betterf2ec0b",
+    trialInfo: "See current plans and trial terms",
+    image: "/babylovegrowth.jpg",
+    readMoreLink: "/learn/babylovegrowth"
+  },
+  {
     name: "SEOSparkPlug",
     description: "AI-powered SEO platform that analyzes 50+ factors, writes code, optimizes social content, and tracks results in one workflow",
     category: "SEO & Digital Marketing",

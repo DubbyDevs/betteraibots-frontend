@@ -28,7 +28,7 @@ function checkHtmlDir(dir, label) {
   for (const f of files) {
     const html = fs.readFileSync(path.join(dir, f), 'utf8');
     const bodyLen = extractArticleBodyText(html).length;
-    const hasNoindex = /noindex/i.test(html);
+    const hasNoindex = /<meta\b(?=[^>]*\bname=["'](?:robots|googlebot)["'])(?=[^>]*\bcontent=["'][^"']*\bnoindex\b)[^>]*>/i.test(html);
     const hasCanonical = html.includes('rel="canonical"');
     if (bodyLen < MIN_BODY_CHARS || hasNoindex || !hasCanonical) {
       bad.push({ file: f, bodyLen, hasNoindex, hasCanonical });
